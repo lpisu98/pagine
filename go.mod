@@ -1,4 +1,4 @@
-module github.com/webpagine/pagine/v2
+module github.com/lpisu98/pagine
 
 go 1.21
 

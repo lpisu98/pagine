@@ -7,7 +7,7 @@ package main
 import (
 	"flag"
 	"fmt"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 	"os"
 	"path/filepath"
 )

@@ -6,7 +6,7 @@ package structure
 
 import (
 	"github.com/jellyterra/collection-go"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 	"maps"
 	"path/filepath"
 )

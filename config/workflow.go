@@ -7,9 +7,9 @@ package config
 import (
 	"fmt"
 	"github.com/jellyterra/collection-go"
-	"github.com/webpagine/pagine/v2/vfs"
-	"github.com/webpagine/pagine/v2/workflow"
-	"github.com/webpagine/pagine/v2/workflow/builtin"
+	"github.com/lpisu98/pagine/vfs"
+	"github.com/lpisu98/pagine/workflow"
+	"github.com/lpisu98/pagine/workflow/builtin"
 	"io/fs"
 	"os"
 )

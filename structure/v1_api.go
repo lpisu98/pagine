@@ -7,7 +7,7 @@ package structure
 import (
 	"bytes"
 	"github.com/jellyterra/collection-go"
-	"github.com/webpagine/pagine/v2/common"
+	"github.com/lpisu98/pagine/common"
 	"maps"
 	"path/filepath"
 )

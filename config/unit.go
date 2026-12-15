@@ -6,8 +6,8 @@ package config
 
 import (
 	"github.com/jellyterra/collection-go"
-	"github.com/webpagine/pagine/v2/structure"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/structure"
+	"github.com/lpisu98/pagine/vfs"
 	"os"
 )
 

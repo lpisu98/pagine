@@ -6,7 +6,7 @@ package structure
 
 import (
 	"github.com/jellyterra/collection-go"
-	"github.com/webpagine/pagine/v2/common"
+	"github.com/lpisu98/pagine/common"
 )
 
 func v1GetFuncMap(c *Context) map[string]any {

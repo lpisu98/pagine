@@ -6,7 +6,7 @@ package structure
 
 import (
 	"bytes"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 	"io"
 	"text/template"
 )

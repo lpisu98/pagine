@@ -5,8 +5,8 @@
 package config
 
 import (
-	"github.com/webpagine/pagine/v2/structure"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/structure"
+	"github.com/lpisu98/pagine/vfs"
 	"regexp"
 	"text/template"
 )

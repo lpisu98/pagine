@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"github.com/fsnotify/fsnotify"
 	"github.com/gorilla/websocket"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 	"io/fs"
 	"net/http"
 	"sync/atomic"

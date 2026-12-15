@@ -7,7 +7,7 @@ package config
 import (
 	"encoding/json"
 	"github.com/go-yaml/yaml"
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 )
 
 func UnmarshalMap(m map[string]any, v any) error {

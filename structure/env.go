@@ -5,7 +5,7 @@
 package structure
 
 import (
-	"github.com/webpagine/pagine/v2/vfs"
+	"github.com/lpisu98/pagine/vfs"
 	"path/filepath"
 	"regexp"
 	"text/template"

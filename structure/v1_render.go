@@ -5,8 +5,8 @@
 package structure
 
 import (
-	"github.com/webpagine/pagine/v2/common"
-	"github.com/webpagine/pagine/v2/render"
+	"github.com/lpisu98/pagine/common"
+	"github.com/lpisu98/pagine/render"
 	"os"
 	"path/filepath"
 )

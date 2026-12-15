@@ -1,6 +1,6 @@
 module github.com/webpagine/pagine/v2
 
-go 1.22.2
+go 1.21
 
 require (
 	github.com/bytesparadise/libasciidoc v0.8.0
